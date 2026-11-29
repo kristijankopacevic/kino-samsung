@@ -1,5 +1,5 @@
 (function () {
-  var V = '202611181959', JS = './assets/index-J0mpyZoL.js', CSS = './assets/style-B8JanuTb.css', UP = 'https://kristijankopacevic.github.io/kino-samsung/', ls = null, cache = null;
+  var V = '202611291827', JS = './assets/index-DhOaA25A.js', CSS = './assets/style-yf5v4iyr.css', UP = 'https://kristijankopacevic.github.io/kino-samsung/', ls = null, cache = null;
   try { ls = window.localStorage; cache = JSON.parse(ls.getItem('kino.app') || 'null'); } catch (e) {}
   try { if (cache && ls.getItem('kino.app.booting') === cache.version) { ls.removeItem('kino.app'); ls.removeItem('kino.app.booting'); cache = null; } } catch (e) {}
   window.KINO_BUILT = V; window.KINO_VERSION = V; window.KINO_UPDATE = UP;
