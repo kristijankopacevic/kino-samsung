@@ -1,3 +1,5 @@
-# Kino za Samsung — ažuriranja
+# Kino for Samsung TV: updates
 
-Izgrađeno sučelje Kina za Samsung TV (Tizen). TV ga sam skine kad je novije od instaliranog. Ovdje nema adresa addona ni ključeva; oni su samo u paketu instaliranom na TV-u.
+The built interface of Kino, a personal TV app, for Samsung TV (Tizen). The TV downloads it by itself when it is newer than the installed one. There are no addon addresses or keys here; they exist only in the package installed on the TV.
+
+The app itself is in Croatian. This repository is an update channel, not source code.
